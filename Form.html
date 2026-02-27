@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="eng">
+      <head>
+        <title>Registation Form </title>
+      </head>
+      <body>
+        <h2>Registation Form</h2>
+        <form>
+            <div>
+            <label for="fullname">Fullname:</label>
+            <input type="text" name="fulllname" id="fullname" required>
+            </div><br/>
+            <div>
+                <label for="Email">Email:</label>
+                <input type="email" name="Email" id="email" required>
+                </div><br/>
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" required>
+                    </div><br/>
+                    <div>
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" name="dob" id="dob" required>
+                        </div><br/>
+                        <div>
+                            <label for="photo">Choose your photo:</label>
+                            <input type="file" name="photo" id="photo">
+                            </div><br/>
+                            <div>
+                                <label for="gender">Gender:</label>
+                                <input type="radio" name="gender" id="gender" value="Male">Male
+                                <input type="radio" name="gender" id="gender" value="Female">Female
+                                </div><br/>
+                                <div>
+                                    <label for="religion">Religion:</label>
+                                    <input type="checkbox" name="religion" id="religion" value="muslim">Islam
+                                    <input type="checkbox" name="religion" id="religion" value="Hindu">Hindu
+                                    </div><br/>
+                                    <div>
+                                        <label for="dept">Department:</label>
+                                        <select name="dept">
+
+                                            <option value="CSE">CSE</option>
+                                            <option value="SWE">SWE</option>
+                                            <option value="EEE">EEE</option>
+                                            <option value="LLB" selected>LLB</option>
+
+                                        </div>                                            
+                                        </select><br/><br/>
+
+                                        <div>
+                                            <label for="comment">Comment:</label><br/>
+                                            <textarea cols="50" rows="10"></textarea>
+                                        </div>
+
+                                        <div>
+                                            <input type="submit" value="Register">
+                                            <input type="reset" value="Cancel">
+                                        </div>
+                                
+        </form>
+
+
+      </body>
+
+</html>

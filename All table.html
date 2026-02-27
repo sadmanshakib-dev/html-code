@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+      <head>
+            <title>Rowspan and Colspan</title>
+           > <style>
+                table{
+                    width: 400px;
+                    height: 200px;
+                    background-color: yellow;
+                    border:3px solid black;
+                    border-collapse:collapse;
+                }
+                td,th{
+                    border:3px solid black;
+                }
+                tr{
+                    text-align:center;
+                }
+            </style>
+      </head>
+      <body>
+            <table>
+                <caption>Contact number</caption>
+                  <thead>
+                          <tr>
+                            <th>Name</th>
+                            <th colspan="2">Telephone</th>
+                          </tr>
+                  </thead>
+                  <tbody>
+                         <tr>
+                             <td>Sadman</td>
+                             <td>01763722898</td>
+                             <td>01606807514</td>
+                         </tr>
+
+
+                  </tbody>
+
+            </table>
+
+            <table>
+                <caption>Student Information</caption>
+                     <thead>
+                            <tr>
+                                <th></th>
+                                <th>First Name </th>
+                                <th>Last name</th>
+                               
+                            </tr>
+
+                     </thead>
+                     <tbody>
+                       
+
+                            <tr>
+                                <td rowspan="3"><b>Students</b></td>
+                                <td>Sadman </td>
+                                <td>Shakib</td>
+                                
+                            </tr>
+                            <tr>
+                               
+                                <td>Sartho</td>
+                                <td>Pramanik</td>
+                            </tr>
+                          
+
+                     </tbody>
+
+            </table>
+            <table>
+                <caption><i><b>Student Details</b></i></caption>
+                <thead>
+                       <tr>
+                           <th>ID</th>
+                           <th>Name</th>
+                           <th>CGPA</th>
+                       </tr>
+   
+                </thead>
+                <tbody>
+                       <tr>
+                           <td>101</td>
+                           <td>Anis</td>
+                           <td>3.92</td>
+                       </tr>
+                       <tr>
+                           <td>102</td>
+                           <td>Rabeya</td>
+                           <td>3.45</td>
+                       </tr>
+                       <tr>
+                           <td>103</td>
+                           <td>Rasel</td>
+                           <td>3.45</td>
+                       </tr>
+      
+                </tbody>
+   
+   
+         </table>
+         <table>
+            <caption>Contact number</caption>
+              <thead>
+                      <tr>
+                        <th>Name</th>
+                        <th colspan="2">Telephone</th>
+                      </tr>
+              </thead>
+              <tbody>
+                     <tr>
+                         <td>Sadman</td>
+                         <td>01763722898</td>
+                         <td rowspan="3">01606807514</td>
+                     </tr>
+                     <tr>
+                        <td>Tonny</td>
+                        <td>01723687596</td>
+                        
+                     </tr>
+                     <tr>
+                        <td>Sartho</td>
+                        <td>01555214545</td>
+                        
+                       
+                     </tr>
+
+
+              </tbody>
+
+        </table>
+
+      </body>
+
+</html>
